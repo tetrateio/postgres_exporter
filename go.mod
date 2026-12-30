@@ -1,6 +1,6 @@
 module github.com/prometheus-community/postgres_exporter
 
-go 1.26.7
+go 1.26.12
 
 require (
 	github.com/DATA-DOG/go-sqlmock v1.5.2
